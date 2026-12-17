@@ -26,7 +26,7 @@ e reconhecer vulnerabilidades comuns, como o uso de senhas fracas.
 
 ### Checando as portas disponiveis
 
-    nmap -sV -p 21,21,80,445,139 192.168.56.101
+    nmap -sV -p 21,22,80,445,139 192.168.56.101
 
    -sV checa a versão dos serviços 
    
