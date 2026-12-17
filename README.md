@@ -137,3 +137,13 @@ e reconhecer vulnerabilidades comuns, como o uso de senhas fracas.
 
   Login realizado com sucesso
 
+## Conclusão e medidas de mitigação
+
+Esse teste demonstra como senhas fracas ou reutilizadas podem ser facilmente descobertas por ferramentas automatizadas de força bruta. Como medidas de proteção é recomendado:
+
+- Uso de senhas fortes e únicas
+- Bloqueio de conta por IP após um número limitado de tentativas
+- Autenticação multifator (MFA)
+- Monitoramento e alertas de tentativas de login suspeitas
+- Desativação de serviços desnecessários (como SMB/FTP quando não utilizados)
+
