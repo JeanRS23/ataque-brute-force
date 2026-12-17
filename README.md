@@ -78,7 +78,7 @@ e reconhecer vulnerabilidades comuns, como o uso de senhas fracas.
    password,
    Login
 
-### Invadindo web com medusa
+### Invasão web com medusa
 
     medusa -h 192.168.56.101 -U users.txt -P pass.txt -M http \
     -m PAGE:'/dvwa/login.php' \
